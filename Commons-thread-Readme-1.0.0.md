@@ -4,7 +4,7 @@ This release was created based on the need to simplify daily software developmen
 
 <a name="summary"></a>
 
-##### The tasks simplified by this lib thread are:
+##### The tasks simplified by this lib are:
 - [Thread delayed](#delay).
 - [Thread timed out](#timeout).
 - [Thread loop](#interval).
