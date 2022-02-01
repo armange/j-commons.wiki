@@ -17,9 +17,9 @@ This release was created based on the need to simplify daily software developmen
 - [The combination of all these factors together.](#allfeatures)
 
 ##### Docs
- - [Javadoc](https://armange.github.io/j-commons/commons-thread/javadoc)
- - [Tests report](https://armange.github.io/j-commons/commons-thread/test)
- - [Jacoco](https://armange.github.io/j-commons/commons-thread/jacoco)
+ - [Javadoc](https://armange.github.io/j-commons/commons-thread/1-0-0/javadoc)
+ - [Tests report](https://armange.github.io/j-commons/commons-thread/1-0-0/test)
+ - [Jacoco](https://armange.github.io/j-commons/commons-thread/1-0-0/jacoco)
 
 [![Nexus][nexusbadge]](https://search.maven.org/artifact/br.com.armange/commons-thread) 
 [![License][licensebadge]](https://github.com/armange/j-commons/blob/development/LICENSE)
